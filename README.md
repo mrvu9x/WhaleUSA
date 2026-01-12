@@ -1,0 +1,2 @@
+# WhaleUSA
+MemeCoin
